@@ -1,0 +1,15 @@
+rppg_block:
+  required_fields:
+    - landmarks_2d
+
+mer_block:
+  required_fields:
+    - landmarks_2d
+    - au_intensity
+    - au_presence
+
+macro_action_block:
+  required_fields:
+    - pose_rotation
+    - pose_translation
+    - landmarks_2d

@@ -1,0 +1,6 @@
+buffer:
+  fast_seconds: 10.0
+  slow_seconds: 240.0
+
+models:
+  mer_model: models/causalnet_weights.pth

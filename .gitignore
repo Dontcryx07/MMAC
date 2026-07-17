@@ -1,0 +1,47 @@
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environment ───────────────────────────────
+venv/
+.env/
+.venv/
+
+# ── IDE / editor ─────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*AGENTS.md
+
+
+# ── OpenFace binary (~493 MB) ─────────────────────────
+# Download from https://github.com/TadasBaltrusaitis/OpenFace
+OpenFace_2.2.0_win_x64/
+
+# ── Trained model weights (~1.1 GB) ───────────────────
+# CausalNet 3-class emotion classifier weights
+models/causalnet_weights.pth
+models/*.pth
+
+# ── Pipeline output (~31 MB) ──────────────────────────
+# OpenFace CSV, aligned faces, fusion state JSON
+output/
+fusion_states.json
+
+# ── Dataset (~32 GB) ──────────────────────────────────
+# DAiSEE videos + EngageNet features — not committed
+data/
+
+# ── HeartVision (separate repo, algorithm extracted into rppg_block.py) ──
+HeartVision/
+
+# ── OS ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
